@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Memory game</title>
+</head>
+<body>
+    <h1>Memory Game</h1>
+    <p>Flip two pairs and find all the pairs</p>
+
+    <label for="difficulty">Difficulty</label>
+    <select name="difficulty" id="difficulty">
+        <option value="easy">easy</option>
+        <option value="medium">medium</option>
+        <option value="hard">hard</option>
+    </select>
+
+    <span id="timer">00:00</span>
+    <span id="tries">10</span>
+    <p id="status" aria-live="polite"></p>
+    <button id="restart" type="button">Restart Game</button>
+
+    <div id="board"></div>
+
+    <section>
+        <h2>Leaderboard</h2>
+        <ol id="leaderboard"></ol>
+    </section>
+</body>
+</html>

@@ -58,7 +58,7 @@ ul {
   min-height: 72px;
 }
 
-.logo {
+.logo-link img {
   display: block;
   width: 150px;
   height: auto;
@@ -66,7 +66,7 @@ ul {
 
 /*  search */
 
-.search-placeholder {
+.search-box {
   flex: 1;
   max-width: 600px;
   padding: 12px 16px;
@@ -101,12 +101,11 @@ ul {
   justify-content: flex-end;
   gap: 14px;
   min-width: max-content;
-  color: #222; ;
+  color: #222;
   font-size: 16px;
   text-align: center;
   white-space: nowrap;
 }
-
 
 .hero {
   display: flex;
@@ -144,4 +143,126 @@ ul {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.hero-heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 40px 0 24px;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.carousel-dots span {
+  width: 64px;
+  height: 4px;
+  background-color: #d0d0d0;
+}
+
+.carousel-dots .dot-1 {
+  background-color: #0084bd;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.card-top {
+  position: relative;
+  padding: 8px;
+}
+
+.card-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+}
+
+.specs {
+  padding-left: 1rem;
+  font-size: 12px;
+  color: #555;
+}
+
+.specs li {
+  list-style: disc;
+  margin-top: 2px;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 2px 10px;
+  background: #e6e6e6;
+  font-size: 12px;
+  z-index: 1;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  background: #f7f7f7;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #666;
+}
+
+.stars {
+  color: #f5a623;
+  letter-spacing: 1px;
+}
+ 
+.card-title {
+  font-size: 11px;
+  color: #666;
+}
+
+.card-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.color-options {
+  display: flex;
+  gap: 6px;
+  margin: 4px 0;
+}
+
+.color {
+  width: 22px;
+  height: 14px;
+  border: 1px solid #ddd;
+}
+
+.color.black   { background: #1c1c1e; }
+.color.silver  { background: #d9d9d9; }
+.color.burgundy{ background: #5b1f2a; }
+.color.glacier { background: #cfd8e3; }
+
+.specs {
+  padding: ;
 }

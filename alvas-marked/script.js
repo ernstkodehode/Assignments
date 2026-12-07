@@ -11,30 +11,27 @@ const products = [
 ];
 
 // 1. products cheaper than 200
-const cheapProducts = products.filter((product) => product.price < 200)
-
+const cheapProducts = products.filter((product) => product.price < 200);
 
 // 2. only the product names
-const productNames = products.map((product) => product.name)
+const productNames = products.map((product) => product.name);
 
-
- // 3. names of electronics products only
+// 3. names of electronics products only
 const electronicsNames = products
   // keep only electronics
   .filter((product) => product.category === "electronics")
   // just write the names
-  .map((product) => product.name)
+  .map((product) => product.name);
 
-
- // 4. true if any product costs 1000 or more
-const hasExpensiveProduct = products.some((product) => product.price >= 1000)
-
+// 4. true if any product costs 1000 or more
+const hasExpensiveProduct = products.some((product) => product.price >= 1000);
 
 // 5. total cost of all products
 const totalCost = products.reduce(
-  (sum, product) => sum + product.price, 0
-)
-
+  // add each price to the running total
+  (sum, product) => sum + product.price,
+  0,
+);
 
 console.log(cheapProducts);
 console.log(productNames);
